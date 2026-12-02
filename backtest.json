@@ -1,524 +1,524 @@
 {
- "generated": "2026-11-24T20:51:13.409Z",
+ "generated": "2026-12-02T08:13:38.559Z",
  "method": "Walk-forward: the data as it stood before each week, projected with model.js, tested against a stand-in line at floor(season-to-date average) + 0.5 because past PrizePicks lines are not available. Probabilities are calibrated per stat with Platt scaling: P(more) = sigmoid(a + b * logit(p)).",
  "seasons": [
   2025,
   2026
  ],
- "weeks": 23,
- "n": 17281,
+ "weeks": 24,
+ "n": 18090,
  "scale": {
-  "pyd": 0.968,
-  "ptd": 0.963,
-  "cmp": 0.964,
-  "att": 0.97,
-  "int": 0.931,
+  "pyd": 0.966,
+  "ptd": 0.945,
+  "cmp": 0.962,
+  "att": 0.968,
+  "int": 0.946,
   "pry": 0.966,
-  "ryd": 0.974,
-  "car": 0.991,
-  "recyd": 0.945,
+  "ryd": 0.982,
+  "car": 0.998,
+  "recyd": 0.949,
   "rec": 0.947,
-  "rry": 0.965,
-  "td": 0.817,
+  "rry": 0.973,
+  "td": 0.825,
   "fan": 0.957
  },
  "platt": {
   "pyd": {
-   "a": 0.0903,
-   "b": 0.7246
+   "a": 0.0873,
+   "b": 0.6993
   },
   "ptd": {
-   "a": 0.0626,
-   "b": 0.9332
+   "a": 0.0767,
+   "b": 0.8779
   },
   "cmp": {
-   "a": 0.1492,
+   "a": 0.1574,
    "b": 1
   },
   "att": {
-   "a": 0.1144,
-   "b": 0.8843
+   "a": 0.1073,
+   "b": 0.8977
   },
   "int": {
-   "a": -0.0731,
-   "b": 0.2214
+   "a": -0.0585,
+   "b": 0.2537
   },
   "pry": {
-   "a": 0.1242,
-   "b": 0.7236
+   "a": 0.1245,
+   "b": 0.7119
   },
   "ryd": {
-   "a": -0.2847,
-   "b": 0.3746
+   "a": -0.2815,
+   "b": 0.359
   },
   "car": {
-   "a": -0.1728,
-   "b": 0.2867
+   "a": -0.1605,
+   "b": 0.2733
   },
   "recyd": {
-   "a": -0.3356,
-   "b": 0.7414
+   "a": -0.3369,
+   "b": 0.7386
   },
   "rec": {
-   "a": -0.2361,
-   "b": 0.544
+   "a": -0.229,
+   "b": 0.5602
   },
   "rry": {
-   "a": -0.2701,
-   "b": 0.485
+   "a": -0.2646,
+   "b": 0.4783
   },
   "td": {
-   "a": -0.1944,
-   "b": 0.7704
+   "a": -0.1995,
+   "b": 0.7721
   },
   "fan": {
-   "a": -0.2509,
-   "b": 0.5008
+   "a": -0.2538,
+   "b": 0.4867
   }
  },
  "shrink": {
-  "pyd": 0.71,
-  "ptd": 0.99,
-  "cmp": 0.95,
-  "att": 0.83,
-  "int": 0.31,
-  "pry": 0.69,
-  "ryd": 0.46,
-  "car": 0.4,
+  "pyd": 0.69,
+  "ptd": 0.94,
+  "cmp": 0.96,
+  "att": 0.84,
+  "int": 0.32,
+  "pry": 0.68,
+  "ryd": 0.42,
+  "car": 0.36,
   "recyd": 0.96,
-  "rec": 0.75,
-  "rry": 0.66,
-  "td": 0.94,
-  "fan": 0.66
+  "rec": 0.76,
+  "rry": 0.63,
+  "td": 0.95,
+  "fan": 0.65
  },
  "markets": {
   "pyd": {
    "label": "Pass Yards",
-   "n": 557,
-   "scale": 0.968,
-   "maeModelRaw": 61.04,
-   "maeModel": 60.83,
-   "maeNaive": 63.28,
-   "biasRaw": -7.4,
-   "bias": -0.05,
-   "overRate": 0.485,
-   "brierUncalibrated": 0.2396,
-   "brierRaw": 0.2406,
-   "brierCalibrated": 0.2394,
+   "n": 579,
+   "scale": 0.966,
+   "maeModelRaw": 61.12,
+   "maeModel": 60.9,
+   "maeNaive": 63.18,
+   "biasRaw": -7.8,
+   "bias": 0.03,
+   "overRate": 0.484,
+   "brierUncalibrated": 0.2404,
+   "brierRaw": 0.2414,
+   "brierCalibrated": 0.24,
    "brierCoinFlip": 0.25,
-   "k": 0.71,
+   "k": 0.69,
    "platt": {
-    "a": 0.0903,
-    "b": 0.7246
+    "a": 0.0873,
+    "b": 0.6993
    },
-   "brierPlatt": 0.2395,
+   "brierPlatt": 0.2401,
    "outOfSample": {
     "season": 2026,
-    "n": 191,
+    "n": 213,
     "kFromPriorSeasons": 0.68,
-    "brierRaw": 0.2441,
-    "brierCalibrated": 0.241,
+    "brierRaw": 0.2454,
+    "brierCalibrated": 0.242,
     "plattFromPriorSeasons": {
      "a": 0.1509,
      "b": 0.7353
     },
-    "brierPlatt": 0.2404
+    "brierPlatt": 0.2418
    }
   },
   "ptd": {
    "label": "Pass TDs",
-   "n": 594,
-   "scale": 0.963,
-   "maeModelRaw": 0.98,
-   "maeModel": 0.97,
-   "maeNaive": 1.01,
-   "biasRaw": -0.06,
+   "n": 620,
+   "scale": 0.945,
+   "maeModelRaw": 0.97,
+   "maeModel": 0.96,
+   "maeNaive": 1,
+   "biasRaw": -0.08,
    "bias": 0,
-   "overRate": 0.567,
-   "brierUncalibrated": 0.2326,
-   "brierRaw": 0.2323,
-   "brierCalibrated": 0.2323,
+   "overRate": 0.561,
+   "brierUncalibrated": 0.235,
+   "brierRaw": 0.2345,
+   "brierCalibrated": 0.2344,
    "brierCoinFlip": 0.25,
-   "k": 0.99,
+   "k": 0.94,
    "platt": {
-    "a": 0.0626,
-    "b": 0.9332
+    "a": 0.0767,
+    "b": 0.8779
    },
-   "brierPlatt": 0.2321,
+   "brierPlatt": 0.2341,
    "outOfSample": {
     "season": 2026,
-    "n": 192,
+    "n": 218,
     "kFromPriorSeasons": 0.85,
-    "brierRaw": 0.2202,
-    "brierCalibrated": 0.2219,
+    "brierRaw": 0.2279,
+    "brierCalibrated": 0.2284,
     "plattFromPriorSeasons": {
      "a": 0.0876,
      "b": 0.7632
     },
-    "brierPlatt": 0.2225
+    "brierPlatt": 0.2292
    }
   },
   "cmp": {
    "label": "Pass Completions",
-   "n": 581,
-   "scale": 0.964,
-   "maeModelRaw": 5.05,
-   "maeModel": 5.04,
-   "maeNaive": 5.41,
-   "biasRaw": -0.74,
-   "bias": 0,
-   "overRate": 0.456,
-   "brierUncalibrated": 0.2271,
-   "brierRaw": 0.2276,
-   "brierCalibrated": 0.2276,
+   "n": 604,
+   "scale": 0.962,
+   "maeModelRaw": 5.06,
+   "maeModel": 5.05,
+   "maeNaive": 5.43,
+   "biasRaw": -0.77,
+   "bias": 0.01,
+   "overRate": 0.455,
+   "brierUncalibrated": 0.2264,
+   "brierRaw": 0.227,
+   "brierCalibrated": 0.227,
    "brierCoinFlip": 0.25,
-   "k": 0.95,
+   "k": 0.96,
    "platt": {
-    "a": 0.1492,
+    "a": 0.1574,
     "b": 1
    },
-   "brierPlatt": 0.2265,
+   "brierPlatt": 0.2258,
    "outOfSample": {
     "season": 2026,
-    "n": 196,
+    "n": 219,
     "kFromPriorSeasons": 0.95,
-    "brierRaw": 0.2408,
-    "brierCalibrated": 0.2399,
+    "brierRaw": 0.2373,
+    "brierCalibrated": 0.2366,
     "plattFromPriorSeasons": {
      "a": 0.1916,
      "b": 1
     },
-    "brierPlatt": 0.236
+    "brierPlatt": 0.233
    }
   },
   "att": {
    "label": "Pass Attempts",
-   "n": 588,
-   "scale": 0.97,
+   "n": 612,
+   "scale": 0.968,
    "maeModelRaw": 7.38,
    "maeModel": 7.35,
-   "maeNaive": 7.89,
-   "biasRaw": -0.93,
+   "maeNaive": 7.88,
+   "biasRaw": -0.99,
    "bias": 0.01,
-   "overRate": 0.461,
-   "brierUncalibrated": 0.2324,
-   "brierRaw": 0.2339,
-   "brierCalibrated": 0.2334,
+   "overRate": 0.456,
+   "brierUncalibrated": 0.2318,
+   "brierRaw": 0.2331,
+   "brierCalibrated": 0.2327,
    "brierCoinFlip": 0.25,
-   "k": 0.83,
+   "k": 0.84,
    "platt": {
-    "a": 0.1144,
-    "b": 0.8843
-   },
-   "brierPlatt": 0.2329,
-   "outOfSample": {
-    "season": 2026,
-    "n": 198,
-    "kFromPriorSeasons": 0.89,
-    "brierRaw": 0.2536,
-    "brierCalibrated": 0.2501,
-    "plattFromPriorSeasons": {
-     "a": 0.0881,
-     "b": 0.9828
-    },
-    "brierPlatt": 0.2484
-   }
-  },
-  "int": {
-   "label": "Interceptions",
-   "n": 531,
-   "scale": 0.931,
-   "maeModelRaw": 0.66,
-   "maeModel": 0.66,
-   "maeNaive": 0.67,
-   "biasRaw": -0.05,
-   "bias": 0,
-   "overRate": 0.469,
-   "brierUncalibrated": 0.2553,
-   "brierRaw": 0.2552,
-   "brierCalibrated": 0.2487,
-   "brierCoinFlip": 0.25,
-   "k": 0.31,
-   "platt": {
-    "a": -0.0731,
-    "b": 0.2214
-   },
-   "brierPlatt": 0.2485,
-   "outOfSample": {
-    "season": 2026,
-    "n": 171,
-    "kFromPriorSeasons": 0.32,
-    "brierRaw": 0.2558,
-    "brierCalibrated": 0.2489,
-    "plattFromPriorSeasons": {
-     "a": -0.1021,
-     "b": 0.1962
-    },
-    "brierPlatt": 0.2495
-   }
-  },
-  "pry": {
-   "label": "Pass+Rush Yds",
-   "n": 578,
-   "scale": 0.966,
-   "maeModelRaw": 63.5,
-   "maeModel": 63.35,
-   "maeNaive": 65.62,
-   "biasRaw": -8.19,
-   "bias": 0.11,
-   "overRate": 0.491,
-   "brierUncalibrated": 0.2408,
-   "brierRaw": 0.2419,
-   "brierCalibrated": 0.2403,
-   "brierCoinFlip": 0.25,
-   "k": 0.69,
-   "platt": {
-    "a": 0.1242,
-    "b": 0.7236
-   },
-   "brierPlatt": 0.2398,
-   "outOfSample": {
-    "season": 2026,
-    "n": 192,
-    "kFromPriorSeasons": 0.73,
-    "brierRaw": 0.249,
-    "brierCalibrated": 0.2447,
-    "plattFromPriorSeasons": {
-     "a": 0.1751,
-     "b": 0.8149
-    },
-    "brierPlatt": 0.2437
-   }
-  },
-  "ryd": {
-   "label": "Rush Yards",
-   "n": 1064,
-   "scale": 0.974,
-   "maeModelRaw": 25.6,
-   "maeModel": 25.37,
-   "maeNaive": 25.47,
-   "biasRaw": -1.36,
-   "bias": -0.01,
-   "overRate": 0.425,
-   "brierUncalibrated": 0.2539,
-   "brierRaw": 0.251,
-   "brierCalibrated": 0.2462,
-   "brierCoinFlip": 0.25,
-   "k": 0.46,
-   "platt": {
-    "a": -0.2847,
-    "b": 0.3746
-   },
-   "brierPlatt": 0.2416,
-   "outOfSample": {
-    "season": 2026,
-    "n": 328,
-    "kFromPriorSeasons": 0.5,
-    "brierRaw": 0.2537,
-    "brierCalibrated": 0.2475,
-    "plattFromPriorSeasons": {
-     "a": -0.2825,
-     "b": 0.4605
-    },
-    "brierPlatt": 0.243
-   }
-  },
-  "car": {
-   "label": "Rush Attempts",
-   "n": 757,
-   "scale": 0.991,
-   "maeModelRaw": 4.4,
-   "maeModel": 4.39,
-   "maeNaive": 4.41,
-   "biasRaw": -0.12,
-   "bias": 0,
-   "overRate": 0.449,
-   "brierUncalibrated": 0.2552,
-   "brierRaw": 0.2543,
-   "brierCalibrated": 0.2463,
-   "brierCoinFlip": 0.25,
-   "k": 0.4,
-   "platt": {
-    "a": -0.1728,
-    "b": 0.2867
-   },
-   "brierPlatt": 0.2451,
-   "outOfSample": {
-    "season": 2026,
-    "n": 244,
-    "kFromPriorSeasons": 0.4,
-    "brierRaw": 0.2517,
-    "brierCalibrated": 0.2439,
-    "plattFromPriorSeasons": {
-     "a": -0.1911,
-     "b": 0.3112
-    },
-    "brierPlatt": 0.2461
-   }
-  },
-  "recyd": {
-   "label": "Receiving Yards",
-   "n": 2144,
-   "scale": 0.945,
-   "maeModelRaw": 25.74,
-   "maeModel": 25.23,
-   "maeNaive": 26.57,
-   "biasRaw": -2.59,
-   "bias": 0.01,
-   "overRate": 0.383,
-   "brierUncalibrated": 0.2404,
-   "brierRaw": 0.2347,
-   "brierCalibrated": 0.2347,
-   "brierCoinFlip": 0.25,
-   "k": 0.96,
-   "platt": {
-    "a": -0.3356,
-    "b": 0.7414
-   },
-   "brierPlatt": 0.2292,
-   "outOfSample": {
-    "season": 2026,
-    "n": 755,
-    "kFromPriorSeasons": 1.12,
-    "brierRaw": 0.2368,
-    "brierCalibrated": 0.2379,
-    "plattFromPriorSeasons": {
-     "a": -0.3018,
-     "b": 0.9128
-    },
-    "brierPlatt": 0.234
-   }
-  },
-  "rec": {
-   "label": "Receptions",
-   "n": 2203,
-   "scale": 0.947,
-   "maeModelRaw": 1.76,
-   "maeModel": 1.73,
-   "maeNaive": 1.82,
-   "biasRaw": -0.21,
-   "bias": 0,
-   "overRate": 0.396,
-   "brierUncalibrated": 0.2396,
-   "brierRaw": 0.2358,
-   "brierCalibrated": 0.2344,
-   "brierCoinFlip": 0.25,
-   "k": 0.75,
-   "platt": {
-    "a": -0.2361,
-    "b": 0.544
+    "a": 0.1073,
+    "b": 0.8977
    },
    "brierPlatt": 0.2323,
    "outOfSample": {
     "season": 2026,
-    "n": 746,
-    "kFromPriorSeasons": 0.81,
-    "brierRaw": 0.239,
-    "brierCalibrated": 0.2361,
+    "n": 222,
+    "kFromPriorSeasons": 0.89,
+    "brierRaw": 0.2482,
+    "brierCalibrated": 0.2454,
     "plattFromPriorSeasons": {
-     "a": -0.2068,
-     "b": 0.6256
+     "a": 0.0881,
+     "b": 0.9828
     },
-    "brierPlatt": 0.2348
+    "brierPlatt": 0.244
+   }
+  },
+  "int": {
+   "label": "Interceptions",
+   "n": 555,
+   "scale": 0.946,
+   "maeModelRaw": 0.67,
+   "maeModel": 0.66,
+   "maeNaive": 0.68,
+   "biasRaw": -0.04,
+   "bias": 0,
+   "overRate": 0.472,
+   "brierUncalibrated": 0.2547,
+   "brierRaw": 0.2547,
+   "brierCalibrated": 0.2487,
+   "brierCoinFlip": 0.25,
+   "k": 0.32,
+   "platt": {
+    "a": -0.0585,
+    "b": 0.2537
+   },
+   "brierPlatt": 0.2485,
+   "outOfSample": {
+    "season": 2026,
+    "n": 195,
+    "kFromPriorSeasons": 0.32,
+    "brierRaw": 0.2547,
+    "brierCalibrated": 0.2486,
+    "plattFromPriorSeasons": {
+     "a": -0.1021,
+     "b": 0.1962
+    },
+    "brierPlatt": 0.2496
+   }
+  },
+  "pry": {
+   "label": "Pass+Rush Yds",
+   "n": 601,
+   "scale": 0.966,
+   "maeModelRaw": 63.58,
+   "maeModel": 63.43,
+   "maeNaive": 65.65,
+   "biasRaw": -8.28,
+   "bias": 0.03,
+   "overRate": 0.493,
+   "brierUncalibrated": 0.2413,
+   "brierRaw": 0.2424,
+   "brierCalibrated": 0.2406,
+   "brierCoinFlip": 0.25,
+   "k": 0.68,
+   "platt": {
+    "a": 0.1245,
+    "b": 0.7119
+   },
+   "brierPlatt": 0.2401,
+   "outOfSample": {
+    "season": 2026,
+    "n": 215,
+    "kFromPriorSeasons": 0.73,
+    "brierRaw": 0.2494,
+    "brierCalibrated": 0.2451,
+    "plattFromPriorSeasons": {
+     "a": 0.1751,
+     "b": 0.8149
+    },
+    "brierPlatt": 0.2441
+   }
+  },
+  "ryd": {
+   "label": "Rush Yards",
+   "n": 1115,
+   "scale": 0.982,
+   "maeModelRaw": 25.74,
+   "maeModel": 25.58,
+   "maeNaive": 25.54,
+   "biasRaw": -0.92,
+   "bias": 0.01,
+   "overRate": 0.428,
+   "brierUncalibrated": 0.2543,
+   "brierRaw": 0.2523,
+   "brierCalibrated": 0.2469,
+   "brierCoinFlip": 0.25,
+   "k": 0.42,
+   "platt": {
+    "a": -0.2815,
+    "b": 0.359
+   },
+   "brierPlatt": 0.2423,
+   "outOfSample": {
+    "season": 2026,
+    "n": 379,
+    "kFromPriorSeasons": 0.5,
+    "brierRaw": 0.255,
+    "brierCalibrated": 0.2483,
+    "plattFromPriorSeasons": {
+     "a": -0.2825,
+     "b": 0.4609
+    },
+    "brierPlatt": 0.245
+   }
+  },
+  "car": {
+   "label": "Rush Attempts",
+   "n": 796,
+   "scale": 0.998,
+   "maeModelRaw": 4.42,
+   "maeModel": 4.42,
+   "maeNaive": 4.42,
+   "biasRaw": -0.02,
+   "bias": 0,
+   "overRate": 0.455,
+   "brierUncalibrated": 0.256,
+   "brierRaw": 0.2558,
+   "brierCalibrated": 0.247,
+   "brierCoinFlip": 0.25,
+   "k": 0.36,
+   "platt": {
+    "a": -0.1605,
+    "b": 0.2733
+   },
+   "brierPlatt": 0.2459,
+   "outOfSample": {
+    "season": 2026,
+    "n": 283,
+    "kFromPriorSeasons": 0.4,
+    "brierRaw": 0.2547,
+    "brierCalibrated": 0.2455,
+    "plattFromPriorSeasons": {
+     "a": -0.1912,
+     "b": 0.3102
+    },
+    "brierPlatt": 0.2485
+   }
+  },
+  "recyd": {
+   "label": "Receiving Yards",
+   "n": 2251,
+   "scale": 0.949,
+   "maeModelRaw": 25.68,
+   "maeModel": 25.22,
+   "maeNaive": 26.49,
+   "biasRaw": -2.42,
+   "bias": -0.01,
+   "overRate": 0.384,
+   "brierUncalibrated": 0.2405,
+   "brierRaw": 0.2352,
+   "brierCalibrated": 0.2353,
+   "brierCoinFlip": 0.25,
+   "k": 0.96,
+   "platt": {
+    "a": -0.3369,
+    "b": 0.7386
+   },
+   "brierPlatt": 0.2296,
+   "outOfSample": {
+    "season": 2026,
+    "n": 862,
+    "kFromPriorSeasons": 1.12,
+    "brierRaw": 0.2371,
+    "brierCalibrated": 0.2381,
+    "plattFromPriorSeasons": {
+     "a": -0.3019,
+     "b": 0.9127
+    },
+    "brierPlatt": 0.2347
+   }
+  },
+  "rec": {
+   "label": "Receptions",
+   "n": 2311,
+   "scale": 0.947,
+   "maeModelRaw": 1.75,
+   "maeModel": 1.73,
+   "maeNaive": 1.82,
+   "biasRaw": -0.21,
+   "bias": 0,
+   "overRate": 0.397,
+   "brierUncalibrated": 0.2392,
+   "brierRaw": 0.2354,
+   "brierCalibrated": 0.2341,
+   "brierCoinFlip": 0.25,
+   "k": 0.76,
+   "platt": {
+    "a": -0.229,
+    "b": 0.5602
+   },
+   "brierPlatt": 0.2321,
+   "outOfSample": {
+    "season": 2026,
+    "n": 854,
+    "kFromPriorSeasons": 0.81,
+    "brierRaw": 0.2375,
+    "brierCalibrated": 0.235,
+    "plattFromPriorSeasons": {
+     "a": -0.2067,
+     "b": 0.6261
+    },
+    "brierPlatt": 0.234
    }
   },
   "rry": {
    "label": "Rush+Rec Yds",
-   "n": 2027,
-   "scale": 0.965,
-   "maeModelRaw": 29.95,
-   "maeModel": 29.58,
-   "maeNaive": 30.6,
-   "biasRaw": -2.3,
-   "bias": 0.02,
-   "overRate": 0.413,
-   "brierUncalibrated": 0.2468,
-   "brierRaw": 0.2434,
-   "brierCalibrated": 0.2415,
+   "n": 2124,
+   "scale": 0.973,
+   "maeModelRaw": 30.07,
+   "maeModel": 29.8,
+   "maeNaive": 30.67,
+   "biasRaw": -1.81,
+   "bias": -0.03,
+   "overRate": 0.418,
+   "brierUncalibrated": 0.2472,
+   "brierRaw": 0.2446,
+   "brierCalibrated": 0.2425,
    "brierCoinFlip": 0.25,
-   "k": 0.66,
+   "k": 0.63,
    "platt": {
-    "a": -0.2701,
-    "b": 0.485
+    "a": -0.2646,
+    "b": 0.4783
    },
-   "brierPlatt": 0.238,
+   "brierPlatt": 0.2389,
    "outOfSample": {
     "season": 2026,
-    "n": 674,
+    "n": 771,
     "kFromPriorSeasons": 0.79,
-    "brierRaw": 0.2477,
-    "brierCalibrated": 0.2443,
+    "brierRaw": 0.2492,
+    "brierCalibrated": 0.2456,
     "plattFromPriorSeasons": {
      "a": -0.2749,
-     "b": 0.6444
+     "b": 0.6445
     },
-    "brierPlatt": 0.2434
+    "brierPlatt": 0.2459
    }
   },
   "td": {
    "label": "Rush+Rec TDs",
-   "n": 2549,
-   "scale": 0.817,
+   "n": 2664,
+   "scale": 0.825,
    "maeModelRaw": 0.52,
-   "maeModel": 0.49,
+   "maeModel": 0.5,
    "maeNaive": 0.55,
-   "biasRaw": -0.09,
+   "biasRaw": -0.08,
    "bias": 0,
    "overRate": 0.297,
-   "brierUncalibrated": 0.2043,
-   "brierRaw": 0.2004,
-   "brierCalibrated": 0.2003,
+   "brierUncalibrated": 0.2041,
+   "brierRaw": 0.2003,
+   "brierCalibrated": 0.2002,
    "brierCoinFlip": 0.25,
-   "k": 0.94,
+   "k": 0.95,
    "platt": {
-    "a": -0.1944,
-    "b": 0.7704
+    "a": -0.1995,
+    "b": 0.7721
    },
-   "brierPlatt": 0.1997,
+   "brierPlatt": 0.1996,
    "outOfSample": {
     "season": 2026,
-    "n": 847,
+    "n": 962,
     "kFromPriorSeasons": 0.89,
-    "brierRaw": 0.1835,
-    "brierCalibrated": 0.1852,
+    "brierRaw": 0.1851,
+    "brierCalibrated": 0.1867,
     "plattFromPriorSeasons": {
-     "a": -0.2934,
-     "b": 0.6233
+     "a": -0.2933,
+     "b": 0.6232
     },
-    "brierPlatt": 0.1861
+    "brierPlatt": 0.1875
    }
   },
   "fan": {
    "label": "Fantasy Score",
-   "n": 3108,
+   "n": 3258,
    "scale": 0.957,
    "maeModelRaw": 6.16,
    "maeModel": 6.07,
-   "maeNaive": 6.29,
+   "maeNaive": 6.28,
    "biasRaw": -0.57,
    "bias": 0,
    "overRate": 0.417,
-   "brierUncalibrated": 0.2477,
-   "brierRaw": 0.2437,
-   "brierCalibrated": 0.2417,
+   "brierUncalibrated": 0.2482,
+   "brierRaw": 0.2441,
+   "brierCalibrated": 0.2421,
    "brierCoinFlip": 0.25,
-   "k": 0.66,
+   "k": 0.65,
    "platt": {
-    "a": -0.2509,
-    "b": 0.5008
+    "a": -0.2538,
+    "b": 0.4867
    },
-   "brierPlatt": 0.2385,
+   "brierPlatt": 0.2388,
    "outOfSample": {
     "season": 2026,
-    "n": 1028,
+    "n": 1178,
     "kFromPriorSeasons": 0.66,
-    "brierRaw": 0.2414,
-    "brierCalibrated": 0.2396,
+    "brierRaw": 0.2429,
+    "brierCalibrated": 0.2407,
     "plattFromPriorSeasons": {
-     "a": -0.2658,
-     "b": 0.493
+     "a": -0.2659,
+     "b": 0.4923
     },
-    "brierPlatt": 0.2387
+    "brierPlatt": 0.2394
    }
   }
  },
@@ -527,35 +527,35 @@
    {
     "from": 0.5,
     "to": 0.55,
-    "n": 4600,
+    "n": 4823,
     "predicted": 0.525,
-    "actual": 0.529
+    "actual": 0.528
    },
    {
     "from": 0.55,
     "to": 0.6,
-    "n": 4090,
+    "n": 4290,
     "predicted": 0.574,
-    "actual": 0.552
+    "actual": 0.55
    },
    {
     "from": 0.6,
     "to": 0.65,
-    "n": 3221,
+    "n": 3378,
     "predicted": 0.624,
-    "actual": 0.61
+    "actual": 0.609
    },
    {
     "from": 0.65,
     "to": 0.7,
-    "n": 2364,
-    "predicted": 0.674,
-    "actual": 0.638
+    "n": 2463,
+    "predicted": 0.673,
+    "actual": 0.639
    },
    {
     "from": 0.7,
     "to": 1,
-    "n": 3006,
+    "n": 3136,
     "predicted": 0.765,
     "actual": 0.704
    }
@@ -564,95 +564,95 @@
    {
     "from": 0.5,
     "to": 0.55,
-    "n": 4514,
+    "n": 4836,
     "predicted": 0.525,
-    "actual": 0.525
+    "actual": 0.524
    },
    {
     "from": 0.55,
     "to": 0.6,
-    "n": 4526,
-    "predicted": 0.575,
+    "n": 4788,
+    "predicted": 0.574,
     "actual": 0.58
    },
    {
     "from": 0.6,
     "to": 0.65,
-    "n": 3565,
+    "n": 3680,
     "predicted": 0.623,
-    "actual": 0.639
-   },
-   {
-    "from": 0.65,
-    "to": 0.7,
-    "n": 2158,
-    "predicted": 0.673,
-    "actual": 0.69
-   },
-   {
-    "from": 0.7,
-    "to": 1,
-    "n": 2518,
-    "predicted": 0.76,
-    "actual": 0.745
-   }
-  ]
- },
- "breakEven2Pick": {
-  "threshold": 0.577,
-  "n": 10252,
-  "hitRate": 0.669,
-  "predicted": 0.66
- },
- "outOfSample": {
-  "season": 2026,
-  "n": 5762,
-  "note": "Calibration fitted on 2025 only, then applied to 2026 games it never saw.",
-  "brierRaw": 0.2359,
-  "brierCalibrated": 0.2312,
-  "brierCoinFlip": 0.25,
-  "calibration": [
-   {
-    "from": 0.5,
-    "to": 0.55,
-    "n": 1191,
-    "predicted": 0.526,
-    "actual": 0.484
-   },
-   {
-    "from": 0.55,
-    "to": 0.6,
-    "n": 1356,
-    "predicted": 0.575,
-    "actual": 0.544
-   },
-   {
-    "from": 0.6,
-    "to": 0.65,
-    "n": 1201,
-    "predicted": 0.624,
     "actual": 0.638
    },
    {
     "from": 0.65,
     "to": 0.7,
-    "n": 867,
-    "predicted": 0.674,
-    "actual": 0.681
+    "n": 2209,
+    "predicted": 0.673,
+    "actual": 0.686
    },
    {
     "from": 0.7,
     "to": 1,
-    "n": 1147,
+    "n": 2577,
+    "predicted": 0.76,
+    "actual": 0.749
+   }
+  ]
+ },
+ "breakEven2Pick": {
+  "threshold": 0.577,
+  "n": 10540,
+  "hitRate": 0.667,
+  "predicted": 0.66
+ },
+ "outOfSample": {
+  "season": 2026,
+  "n": 6571,
+  "note": "Calibration fitted on 2025 only, then applied to 2026 games it never saw.",
+  "brierRaw": 0.2366,
+  "brierCalibrated": 0.2321,
+  "brierCoinFlip": 0.25,
+  "calibration": [
+   {
+    "from": 0.5,
+    "to": 0.55,
+    "n": 1365,
+    "predicted": 0.526,
+    "actual": 0.481
+   },
+   {
+    "from": 0.55,
+    "to": 0.6,
+    "n": 1569,
+    "predicted": 0.575,
+    "actual": 0.545
+   },
+   {
+    "from": 0.6,
+    "to": 0.65,
+    "n": 1390,
+    "predicted": 0.624,
+    "actual": 0.626
+   },
+   {
+    "from": 0.65,
+    "to": 0.7,
+    "n": 979,
+    "predicted": 0.674,
+    "actual": 0.676
+   },
+   {
+    "from": 0.7,
+    "to": 1,
+    "n": 1268,
     "predicted": 0.757,
-    "actual": 0.726
+    "actual": 0.729
    }
   ],
   "breakEven2Pick": {
    "threshold": 0.577,
-   "n": 3797,
-   "hitRate": 0.662,
-   "predicted": 0.67
+   "n": 4321,
+   "hitRate": 0.656,
+   "predicted": 0.669
   }
  }
 }
